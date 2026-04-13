@@ -1,0 +1,14 @@
+#fastapi
+#uvicorn
+tensorflow
+numpy
+#python-multipart
+pillow
+opencv-python
+gradio
+streamlit
+lime
+shap
+scikit-image
+matplotlib
+pandas
